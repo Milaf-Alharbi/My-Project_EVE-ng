@@ -25,7 +25,7 @@ A three-tier hierarchical campus network built in EVE-NG, featuring redundant di
 |-----------------|---------------|
 |   R <-> MLS1    | 10.10.10.0/30 |
 |   R <-> MLS2    | 10.10.10.4/30 |
-| Server <-> MLS1 | 10.10.10.4/30 |
+| Server <-> MLS1 | 192.168.99.10/24 |
 
 ## 5-End Devices
 |    Device    |VLAN|
